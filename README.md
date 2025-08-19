@@ -1,0 +1,1 @@
+# Quadratic-Unconstrained-Binary-Optimization-QUBO-Formulation
